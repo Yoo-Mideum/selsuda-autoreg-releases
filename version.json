@@ -1,7 +1,7 @@
 {
- "latest": "v254",
+ "latest": "v255",
  "backend": "b192",
- "note": "가입하기 → 가입 페이지 바로 열림 · 고시·KC 빠지면 사진 전에 멈춤(수동입력에서 채우면 재개) · 고치기에 고시 붙여넣기·고시 사진·완성본 사진 · 고시 겹침 정리 · 업데이트 안내",
+ "note": "새 버전을 버튼 없이 저절로 받음(등록 중이면 끝난 뒤) · 가입하기 → 가입 페이지 · 고시·KC 빠지면 사진 전에 멈춤 · 고치기 메뉴",
  "url": "https://github.com/Yoo-Mideum/selsuda-autoreg-releases/releases/latest",
  "patch": {
   "base": "https://raw.githubusercontent.com/Yoo-Mideum/selsuda-autoreg-releases/main/payload/",
@@ -13,17 +13,17 @@
    },
    {
     "path": "확장프로그램/autoregister.js",
-    "sha256": "29e940a66ccef7fcf5285485b4023c88dcbc58b926ddbab82f0884c0344f24a5",
-    "size": 287677
+    "sha256": "764bc03345b7b6bd10d44b9e2060fe16f92deace0838cccff7a80f36244c345f",
+    "size": 289596
    },
    {
     "path": "확장프로그램/background.js",
-    "sha256": "0606a7a5083e3657220e264c8b82beeb8d5a0a42cd6de1c9c3ad87cb5ccf266f",
-    "size": 70075
+    "sha256": "004dc6e01cca42ca8097c4ccf1704566dbae89a64a9e491d4f1054743b653a1c",
+    "size": 70483
    },
    {
     "path": "확장프로그램/manifest.json",
-    "sha256": "d633ef0321356ac0e29e638c1cf5f2448f3004c4b4f16ef83035c697becd9401",
+    "sha256": "b9be0b63dc23fdfe61ff41298df6a0fab0f3acbf15e8ddddcc917da7f2d012c3",
     "size": 1001
    },
    {
@@ -43,7 +43,7 @@
    },
    {
     "path": "확장프로그램/설명서.html",
-    "sha256": "669a942139ee30b986aaa011bdd3ac648904cab4f7c60e958ac2e9836dac1297",
+    "sha256": "363780d1c3e7ee65fff828dfa2647110fc14001d8177d60fe7aee9de9755f69a",
     "size": 719219
    },
    {
