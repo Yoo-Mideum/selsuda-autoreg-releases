@@ -1,7 +1,7 @@
 {
- "latest": "v252",
- "backend": "b191",
- "note": "수량 칸을 그룹상품 하나로 묶어 올리기(시험) · 리뷰 사진이 상품과 다르면 빼고 만들기",
+ "latest": "v253",
+ "backend": "b192",
+ "note": "고시·KC 빠지면 사진 전에 멈춤(수동입력에서 채우면 재개) · 고치기에 고시 붙여넣기·고시 사진·완성본 사진 · 고시 겹침 정리 · 업데이트 안내",
  "url": "https://github.com/Yoo-Mideum/selsuda-autoreg-releases/releases/latest",
  "patch": {
   "base": "https://raw.githubusercontent.com/Yoo-Mideum/selsuda-autoreg-releases/main/payload/",
@@ -13,17 +13,17 @@
    },
    {
     "path": "확장프로그램/autoregister.js",
-    "sha256": "6f3b2d4f8c332de0b72df72a1830296e3c4e9d1a45a720facaebcace01c22d63",
-    "size": 271184
+    "sha256": "4746dd94b2eebf800bd7cd75e28aa2b75c5eea43af0fcfe583a4efcf64a599ed",
+    "size": 287575
    },
    {
     "path": "확장프로그램/background.js",
-    "sha256": "a7086f7f97922b55e3e1be35664fcb342bf6f47f6cfddf93af5fb3edf373e000",
-    "size": 69504
+    "sha256": "0606a7a5083e3657220e264c8b82beeb8d5a0a42cd6de1c9c3ad87cb5ccf266f",
+    "size": 70075
    },
    {
     "path": "확장프로그램/manifest.json",
-    "sha256": "ea9af6e364a3f8a926526501f57303f4c10b24d5d49d9e93d903441d4badc286",
+    "sha256": "8d2c6952d57b60df601446b1b2a9626339db6ea1db7b9c6e57e3ae79d9c512e3",
     "size": 1001
    },
    {
@@ -43,7 +43,7 @@
    },
    {
     "path": "확장프로그램/설명서.html",
-    "sha256": "b25a7aaddc35dfa1adf78867dfa7112372c13d285d94379fcc37ffe355fa32b4",
+    "sha256": "e1c44e7093ccbd6a523267ca307dd83c3f1ae1c0a81cf612a924cdf2e07cfb42",
     "size": 719219
    },
    {
@@ -58,8 +58,8 @@
    },
    {
     "path": "백엔드/mapping.pyc",
-    "sha256": "10a65c65cbcd3619ff0a07d3d7356a384e5a5491cfe5b570473dfdf15c48611b",
-    "size": 75657
+    "sha256": "0d517753edaa0c5773927f045d28a226b7210842ed957b6306615cf490ecc09c",
+    "size": 81642
    },
    {
     "path": "백엔드/naver_client.pyc",
@@ -68,8 +68,8 @@
    },
    {
     "path": "백엔드/server.pyc",
-    "sha256": "ca940ba0ba7781fa2b87ca59546741b3a366c43f05b3624207d5c9032438ea07",
-    "size": 294804
+    "sha256": "600dca2e264cf3acb693fbec1cd71fa4db12d7e97571614effb614ebd87b1962",
+    "size": 304575
    }
   ]
  }
