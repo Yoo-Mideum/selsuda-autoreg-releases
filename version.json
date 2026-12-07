@@ -1,7 +1,7 @@
 {
  "latest": "v258",
  "backend": "b195",
- "note": "서버가 꺼져 있으면 스스로 다시 켜기·다시 설치(v257) · 확장 목록에 버전 표시 · 새 버전 저절로 받기 · 가입하기 → 가입 페이지 · 고시·KC 빠지면 사진 전에 멈춤",
+ "note": "위탁 품절 · 가격 감시(v258) · 서버가 꺼져 있으면 스스로 다시 켜기 · 새 버전 저절로 받기",
  "url": "https://github.com/Yoo-Mideum/selsuda-autoreg-releases/releases/latest",
  "patch": {
   "base": "https://raw.githubusercontent.com/Yoo-Mideum/selsuda-autoreg-releases/main/payload/",
