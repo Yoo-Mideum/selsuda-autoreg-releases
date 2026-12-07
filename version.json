@@ -1,7 +1,7 @@
 {
- "latest": "v258",
- "backend": "b195",
- "note": "위탁 품절 · 가격 감시(v258) · 서버가 꺼져 있으면 스스로 다시 켜기 · 새 버전 저절로 받기",
+ "latest": "v259",
+ "backend": "b196",
+ "note": "상품 등록할 때 설정(v259: 제주·도서산간·반품·교환비·1인 최대 구매수량·공지) · 위탁 품절 · 가격 감시 · 새 버전 저절로 받기",
  "url": "https://github.com/Yoo-Mideum/selsuda-autoreg-releases/releases/latest",
  "patch": {
   "base": "https://raw.githubusercontent.com/Yoo-Mideum/selsuda-autoreg-releases/main/payload/",
@@ -13,8 +13,8 @@
    },
    {
     "path": "확장프로그램/autoregister.js",
-    "sha256": "4ee6db80a193af6b8f5231a0b9ff166f665f90f7e3bcb20af1ab8b6b3893b771",
-    "size": 308204
+    "sha256": "aef8a98c1daa6104eb374ef7e01846b7a6a7d519e687d4674225a30f9ef5a1cc",
+    "size": 315923
    },
    {
     "path": "확장프로그램/background.js",
@@ -23,7 +23,7 @@
    },
    {
     "path": "확장프로그램/manifest.json",
-    "sha256": "71da49f78b90cabcf5262c1aa4755fb7f53307ede297b5fdfdf935837f62a824",
+    "sha256": "54fc18003ae2e1ab7807c1206fc3803918321f13d566daa60ecd56438be4f140",
     "size": 1050
    },
    {
@@ -43,8 +43,8 @@
    },
    {
     "path": "확장프로그램/설명서.html",
-    "sha256": "ee2b0e60ed92e27658f5f3a3837129484f84c74d04b7d1a4b2293e36530df5f5",
-    "size": 721033
+    "sha256": "d57e5eb9cd9015545c2d9de6876682670641bc452f3f76064ec0667753f092ad",
+    "size": 722550
    },
    {
     "path": "백엔드/categories.pyc",
@@ -58,8 +58,8 @@
    },
    {
     "path": "백엔드/mapping.pyc",
-    "sha256": "0d517753edaa0c5773927f045d28a226b7210842ed957b6306615cf490ecc09c",
-    "size": 81642
+    "sha256": "2bbb6b4db1e6b1e4f79f0850d61e390940da54d3a1bb5f377cdf78b7988b4002",
+    "size": 81994
    },
    {
     "path": "백엔드/naver_client.pyc",
@@ -73,8 +73,8 @@
    },
    {
     "path": "백엔드/server.pyc",
-    "sha256": "1b71a187e1a55405a9c4e911c99af8cfd0fe9fb3fc1c2e455abd052f7fc1cea3",
-    "size": 324971
+    "sha256": "d181d8d12f334d9cde031ee97171b230eca8b1f8db829a71a87a1966c95295ff",
+    "size": 330385
    },
    {
     "path": "백엔드/watch.pyc",
