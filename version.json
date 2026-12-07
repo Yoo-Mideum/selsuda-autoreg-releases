@@ -1,6 +1,6 @@
 {
- "latest": "v257",
- "backend": "b194",
+ "latest": "v258",
+ "backend": "b195",
  "note": "서버가 꺼져 있으면 스스로 다시 켜기·다시 설치(v257) · 확장 목록에 버전 표시 · 새 버전 저절로 받기 · 가입하기 → 가입 페이지 · 고시·KC 빠지면 사진 전에 멈춤",
  "url": "https://github.com/Yoo-Mideum/selsuda-autoreg-releases/releases/latest",
  "patch": {
@@ -13,17 +13,17 @@
    },
    {
     "path": "확장프로그램/autoregister.js",
-    "sha256": "001d6d60da7d894acb9343135356b16e63ca1897a9c582f96d21ef5fe138dd2a",
-    "size": 294387
+    "sha256": "4ee6db80a193af6b8f5231a0b9ff166f665f90f7e3bcb20af1ab8b6b3893b771",
+    "size": 308204
    },
    {
     "path": "확장프로그램/background.js",
-    "sha256": "004dc6e01cca42ca8097c4ccf1704566dbae89a64a9e491d4f1054743b653a1c",
-    "size": 70483
+    "sha256": "f7b2ba05352596cca98bf9af1395a8ddb2cba7eef37dcf3b92241d139236a30c",
+    "size": 75037
    },
    {
     "path": "확장프로그램/manifest.json",
-    "sha256": "1c88052af84877aa07427e1b34b4d718660ccaccaccbcdb6170a096a4c6c37dd",
+    "sha256": "71da49f78b90cabcf5262c1aa4755fb7f53307ede297b5fdfdf935837f62a824",
     "size": 1050
    },
    {
@@ -43,8 +43,8 @@
    },
    {
     "path": "확장프로그램/설명서.html",
-    "sha256": "2be6999dfe6be53dfd2f652fa7b3fa256a71a73cb4da1960defb05c24bd04ab6",
-    "size": 719219
+    "sha256": "ee2b0e60ed92e27658f5f3a3837129484f84c74d04b7d1a4b2293e36530df5f5",
+    "size": 721033
    },
    {
     "path": "백엔드/categories.pyc",
@@ -73,8 +73,13 @@
    },
    {
     "path": "백엔드/server.pyc",
-    "sha256": "600fa4f357cbc7cb527cd72be226d2308104fb42131fc04849fe25cc7a0fe708",
-    "size": 311272
+    "sha256": "1b71a187e1a55405a9c4e911c99af8cfd0fe9fb3fc1c2e455abd052f7fc1cea3",
+    "size": 324971
+   },
+   {
+    "path": "백엔드/watch.pyc",
+    "sha256": "3e27459868ccde356fa3adef1d1a72ee8a5379053ee492ad8a08e7ec24e8c038",
+    "size": 17238
    }
   ]
  }
