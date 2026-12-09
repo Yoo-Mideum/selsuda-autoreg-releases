@@ -1,7 +1,7 @@
 {
- "latest": "v261",
- "backend": "b198",
- "note": "전자제품 고시 전용 양식·KC 적합 확인(v261) · 상품 등록할 때 설정(v260: 반품 4천·교환 8천 기본 / 제주·도서산간·1인 최대 구매수량·공지) · 위탁 품절 · 가격 감시 · 새 버전 저절로 받기",
+ "latest": "v262",
+ "backend": "b199",
+ "note": "KC 번호 모델명으로 찾기·고시 칸 정리(v262) · 전자제품 고시 전용 양식·KC 적합 확인(v261) · 상품 등록할 때 설정(v260: 반품 4천·교환 8천 기본 / 제주·도서산간·1인 최대 구매수량·공지) · 위탁 품절 · 가격 감시 · 새 버전 저절로 받기",
  "url": "https://github.com/Yoo-Mideum/selsuda-autoreg-releases/releases/latest",
  "patch": {
   "base": "https://raw.githubusercontent.com/Yoo-Mideum/selsuda-autoreg-releases/main/payload/",
@@ -13,8 +13,8 @@
    },
    {
     "path": "확장프로그램/autoregister.js",
-    "sha256": "6a705573e789e6284f12fa4b15d61b4168addbfcc70be201b014da7fc04d4f9a",
-    "size": 318022
+    "sha256": "bcde60f30c3bc2934e0ee4216457a6126af57778b535dc325661728894ce59cc",
+    "size": 318976
    },
    {
     "path": "확장프로그램/background.js",
@@ -23,7 +23,7 @@
    },
    {
     "path": "확장프로그램/manifest.json",
-    "sha256": "f5a46726e5756e6deec284f9ec68dd868d8ea69d8f45de3a6aa4886a0b0c4182",
+    "sha256": "00177307df8c505426a5a171ba67dc68eda2268499658927e2e6f4119cc8a17b",
     "size": 1050
    },
    {
@@ -43,7 +43,7 @@
    },
    {
     "path": "확장프로그램/설명서.html",
-    "sha256": "4c07b8a7a9e71fa50ad257c1e8c416e01224db536aca4d199782ce549a4e0fb6",
+    "sha256": "b073722b9af3462cc4b356d4266e62e5aaa72bc26cf57a9e74cbb37dd94105db",
     "size": 722605
    },
    {
@@ -58,13 +58,13 @@
    },
    {
     "path": "백엔드/kc_verify.pyc",
-    "sha256": "4dd7a74f7ab5a1dbee77348f549ff90c18bfc182cfb302fd863387364c45263b",
-    "size": 11148
+    "sha256": "c25f0e58fdc63dc44b31b11222805cd5b309d26b406fe5428b1f2c23eae886bc",
+    "size": 13104
    },
    {
     "path": "백엔드/mapping.pyc",
-    "sha256": "d2a0fe0459cfbce67b3a33530dab6b7b94d0717310f8a1e96279ab2470926dbb",
-    "size": 97286
+    "sha256": "bc9002604a15139d7b82e2eb3bc8aa9e2e6f72d02d2c1cd82896996fa71cacf4",
+    "size": 101181
    },
    {
     "path": "백엔드/naver_client.pyc",
@@ -78,8 +78,8 @@
    },
    {
     "path": "백엔드/server.pyc",
-    "sha256": "95f7e00293d3cdf8c09c1cd118d28c055f9202d076e39a4053bfaa005959cb40",
-    "size": 336716
+    "sha256": "55fbb4f6879df648e54a04b9ba52bf4b5ab4ff8be7bbe73feaefbb2aac2bac8a",
+    "size": 345218
    },
    {
     "path": "백엔드/watch.pyc",
